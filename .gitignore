@@ -83,6 +83,7 @@ Visual Studio 2015/
 .env.production.local
 *.env
 *.env.*
+!.env.example
 .secrets
 *.pem
 *.key
