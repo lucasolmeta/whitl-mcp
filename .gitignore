@@ -146,3 +146,10 @@ crashdump/
 .vagrant/
 /data
 /vector_store
+
+# ==========================================
+# 7. MISCELLANEOUS
+# ==========================================
+
+notes.md
+test.py

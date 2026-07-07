@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "whitl"
+version = "0.1.0"
+description = "Local-first prompt sanitizer and optimizer for AI-native IDEs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+whitl-process = "whitl.cli:main"
+whitl = "whitl.cli:config_main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/whitl"]
+force-include = { "src/whitl/yagni/skill.md" = "whitl/yagni/skill.md" }
